@@ -1,0 +1,11 @@
+cython
+flask
+joblib
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+seaborn
+xgboost
+pickle
